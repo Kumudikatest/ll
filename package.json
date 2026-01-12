@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "dependencies": {
     "slappforge-sdk-redis": "0.0.3",
-    "aws-sdk": "2.176.0"
+    "aws-sdk": "2.1693.0"
   },
   "devDependencies": {}
 }
